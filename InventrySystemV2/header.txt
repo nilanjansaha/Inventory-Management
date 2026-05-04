@@ -1,0 +1,5 @@
+workspaceuid: a79ee019-e005-456e-96a3-f193fe2a6360
+requestid: f47ac10b-58cc-4372-a567-0e02b2c3d479
+applicationuid: d138b63c-3a5c-f693-782e-f14e4528f222
+WorkspaceName: BrdUploads
+File Name: BRD_inventoryManagement.docx

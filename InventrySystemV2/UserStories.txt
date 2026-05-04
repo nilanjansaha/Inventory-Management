@@ -1,0 +1,112 @@
+USER STORIES GENERATED FROM BRD ANALYSIS
+==========================================
+
+STORY ID: 2442
+TITLE: Purchase Order Management
+DESCRIPTION: As an inventory manager, I want to create, view, update, and delete purchase orders so that I can efficiently manage procurement processes.
+FUNCTIONAL STEPS: 
+1. Log in to the system. 
+2. Navigate to the Purchase Order Management module. 
+3. Click on 'Create New Purchase Order' and fill in the required fields (ID, name, description). 
+4. Save the purchase order. 
+5. Select an existing purchase order to update its details. 
+6. Save the updated purchase order. 
+7. Select an existing purchase order to delete it. 
+8. Confirm the deletion. 
+9. View the details of a purchase order to see financial information.
+STORY POINTS: 5
+ACCEPTANCE CRITERIA: 
+1. Given I am logged into the system, when I navigate to the Purchase Order Management module, then I should be able to create a new purchase order with a unique ID, name, and description. 
+2. Given an existing purchase order, when I update its details, then the changes should be saved successfully. 
+3. Given an existing purchase order, when I delete it, then it should no longer appear in the list of purchase orders. 
+4. Given a purchase order, when I view its details, then I should see all associated financial details for each purchase order line.
+
+---
+
+STORY ID: 2443
+TITLE: Sales Order Management
+DESCRIPTION: As a sales manager, I want to create, update, and delete sales orders so that I can manage customer sales efficiently.
+FUNCTIONAL STEPS: 
+1. Log in to the system. 
+2. Navigate to the Sales Order Management module. 
+3. Click on 'Create New Sales Order' and fill in the required fields (product items, quantities, prices, discounts). 
+4. Save the sales order. 
+5. Select an existing sales order to update its details. 
+6. Save the updated sales order. 
+7. Select an existing sales order to delete it. 
+8. Confirm the deletion. 
+9. View the details of a sales order to see sales order lines.
+STORY POINTS: 5
+ACCEPTANCE CRITERIA: 
+1. Given I am logged into the system, when I navigate to the Sales Order Management module, then I should be able to create a new sales order with product items, quantities, prices, and discounts. 
+2. Given an existing sales order, when I update its details, then the changes should be saved successfully. 
+3. Given an existing sales order, when I delete it, then it should no longer appear in the list of sales orders. 
+4. Given a sales order, when I view its details, then I should see all associated sales order lines.
+
+---
+
+STORY ID: 2444
+TITLE: Customer Profile Management
+DESCRIPTION: As an inventory manager, I want to create, update, and delete customer profiles so that I can maintain accurate customer information.
+FUNCTIONAL STEPS: 
+1. Log in to the system. 
+2. Navigate to the Customer Profile Management module. 
+3. Click on 'Add New Customer Profile' and fill in the required fields (unique identifiers, names, descriptions). 
+4. Save the customer profile. 
+5. Select an existing customer profile to update its details. 
+6. Save the updated customer profile. 
+7. Select an existing customer profile to delete it. 
+8. Confirm the deletion. 
+9. Categorize a customer profile by assigning it to a category.
+STORY POINTS: 5
+ACCEPTANCE CRITERIA: 
+1. Given I am logged into the system, when I navigate to the Customer Profile Management module, then I should be able to add a new customer profile with unique identifiers, names, and descriptions. 
+2. Given an existing customer profile, when I update its details, then the changes should be saved successfully. 
+3. Given an existing customer profile, when I delete it, then it should no longer appear in the list of customer profiles. 
+4. Given a customer profile, when I categorize it, then it should be assigned to the appropriate category.
+
+---
+
+STORY ID: 2445
+TITLE: Product Pricing Adjustment
+DESCRIPTION: As an inventory manager, I want to adjust product prices based on sales data so that I can maintain competitive and up-to-date pricing.
+FUNCTIONAL STEPS: 
+1. Log in to the system. 
+2. Navigate to the Product Pricing Adjustment module. 
+3. Specify the percentage increase for products sold in the last six months. 
+4. Apply the adjustment. 
+5. Verify that the default selling prices of the products have been updated.
+STORY POINTS: 3
+ACCEPTANCE CRITERIA: 
+1. Given I am logged into the system, when I navigate to the Product Pricing Adjustment module, then I should be able to specify a percentage increase for products sold in the last six months. 
+2. Given the specified percentage, when I apply the adjustment, then the default selling prices of the products should be updated accordingly.
+
+---
+
+STORY ID: 2446
+TITLE: Monthly Sales Summary
+DESCRIPTION: As an inventory manager, I want to generate monthly sales summaries for each branch so that I can analyze sales performance.
+FUNCTIONAL STEPS: 
+1. Log in to the system. 
+2. Navigate to the Monthly Sales Summary module. 
+3. Select a specific month and year. 
+4. Generate the report. 
+5. View the report to analyze total sales, total quantity, and the number of orders for each branch and customer.
+STORY POINTS: 3
+ACCEPTANCE CRITERIA: 
+1. Given I am logged into the system, when I navigate to the Monthly Sales Summary module, then I should be able to select a specific month and year. 
+2. Given the selected month and year, when I generate the report, then I should see total sales, total quantity, and the number of orders for each branch and customer.
+
+===================================
+SUMMARY
+===================================
+Total User Stories Generated: 5
+Total Story Points: 21
+Primary Functional Areas Covered:
+- Purchase Order Management
+- Sales Order Management 
+- Customer Profile Management
+- Product Pricing Adjustment
+- Monthly Sales Summary
+
+Note: Additional functionalities mentioned in the BRD (Cash Bank Management, Vendor Data Handling, Shipment Management, Code Editing and Debugging) may require additional user stories for complete coverage.
